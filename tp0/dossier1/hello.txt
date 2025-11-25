@@ -1,0 +1,2 @@
+Bonjour sehll,
+<<Le shell est charge de faire l'intermediaire entre le systeme d'exploitation et l'utilisateur grace aux ligne de commandessaises par ce dernier.>>
